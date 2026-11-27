@@ -13,9 +13,11 @@ import com.jetpackcomposefullcourse.core_components.FilledButtonSample
 import com.jetpackcomposefullcourse.core_components.FilledTonalButton
 import com.jetpackcomposefullcourse.core_components.ImageSample
 import com.jetpackcomposefullcourse.core_components.OutlinedButtonSample
+import com.jetpackcomposefullcourse.floating_button.ExtendedFloatingButtonExample
 import com.jetpackcomposefullcourse.inputChips.InputChipExample
 import com.jetpackcomposefullcourse.layout_composables.ColumnExample
 import com.jetpackcomposefullcourse.layout_composables.ConstraintLayoutExample
+import com.jetpackcomposefullcourse.menu.DropDownMenuExample
 import com.jetpackcomposefullcourse.ui.theme.JetpackComposeFullCourseTheme
 
 class MainActivity : ComponentActivity() {
@@ -41,7 +43,9 @@ class MainActivity : ComponentActivity() {
 //                ElevatedCardExample()
 //                CheckboxExample()
 //                InputChipExample()
-                DialogWithImage()
+//                DialogWithImage()
+//                ExtendedFloatingButtonExample()
+                DropDownMenuExample()
             }
 
         }
