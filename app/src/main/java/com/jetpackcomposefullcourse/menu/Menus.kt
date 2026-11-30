@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AccountBox
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Settings
@@ -54,6 +55,18 @@ fun DropDownMenuExample() {
                     trailingIcon = {
                         Icon(
                             Icons.Default.Settings,
+                            contentDescription = "Settings Icon"
+                        )
+                    },
+                    onClick = { expanded = false },
+                )
+
+                HorizontalDivider()
+                DropdownMenuItem(
+                    text = { Text("About us") },
+                    trailingIcon = {
+                        Icon(
+                            Icons.Default.AccountBox,
                             contentDescription = "Settings Icon"
                         )
                     },

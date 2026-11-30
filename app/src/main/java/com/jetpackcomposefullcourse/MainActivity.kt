@@ -19,6 +19,7 @@ import com.jetpackcomposefullcourse.layout_composables.ColumnExample
 import com.jetpackcomposefullcourse.layout_composables.ConstraintLayoutExample
 import com.jetpackcomposefullcourse.menu.DropDownMenuExample
 import com.jetpackcomposefullcourse.ui.theme.JetpackComposeFullCourseTheme
+import com.scaffold.ScaffoldExample
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -45,7 +46,8 @@ class MainActivity : ComponentActivity() {
 //                InputChipExample()
 //                DialogWithImage()
 //                ExtendedFloatingButtonExample()
-                DropDownMenuExample()
+//                DropDownMenuExample()
+                ScaffoldExample()
             }
 
         }
