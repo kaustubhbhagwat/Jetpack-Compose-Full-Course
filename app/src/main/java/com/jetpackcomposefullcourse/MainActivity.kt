@@ -18,6 +18,7 @@ import com.jetpackcomposefullcourse.inputChips.InputChipExample
 import com.jetpackcomposefullcourse.layout_composables.ColumnExample
 import com.jetpackcomposefullcourse.layout_composables.ConstraintLayoutExample
 import com.jetpackcomposefullcourse.menu.DropDownMenuExample
+import com.jetpackcomposefullcourse.navigationdrawer.NavigationDrawerExample
 import com.jetpackcomposefullcourse.ui.theme.JetpackComposeFullCourseTheme
 import com.scaffold.ScaffoldExample
 
@@ -47,9 +48,9 @@ class MainActivity : ComponentActivity() {
 //                DialogWithImage()
 //                ExtendedFloatingButtonExample()
 //                DropDownMenuExample()
-                ScaffoldExample()
+//                ScaffoldExample()
+                NavigationDrawerExample()
             }
-
         }
     }
 }
