@@ -19,6 +19,7 @@ import com.jetpackcomposefullcourse.layout_composables.ColumnExample
 import com.jetpackcomposefullcourse.layout_composables.ConstraintLayoutExample
 import com.jetpackcomposefullcourse.menu.DropDownMenuExample
 import com.jetpackcomposefullcourse.navigationdrawer.NavigationDrawerExample
+import com.jetpackcomposefullcourse.progressindicator.CircularIndicatorExample
 import com.jetpackcomposefullcourse.ui.theme.JetpackComposeFullCourseTheme
 import com.scaffold.ScaffoldExample
 
@@ -49,7 +50,8 @@ class MainActivity : ComponentActivity() {
 //                ExtendedFloatingButtonExample()
 //                DropDownMenuExample()
 //                ScaffoldExample()
-                NavigationDrawerExample()
+//                NavigationDrawerExample()
+                CircularIndicatorExample()
             }
         }
     }
