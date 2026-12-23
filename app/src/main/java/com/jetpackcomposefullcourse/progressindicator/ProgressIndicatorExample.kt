@@ -42,6 +42,4 @@ fun CircularIndicatorExample() {
             trackColor = MaterialTheme.colorScheme.surfaceVariant
         )
     }
-
-
 }
